@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anamnese | Personal Juliano</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="app-container">
+        <h1>Sua Jornada Começa Aqui!</h1>
+        <p class="subtitle">Responda algumas perguntas para eu te conhecer melhor.</p>
+
+        <div id="quiz-container">
+            <div id="question-card" class="card active">
+                </div>
+            
+            <div id="result-card" class="card hidden">
+                <h2>Obrigado por responder!</h2>
+                <p>Aqui está um resumo do seu perfil:</p>
+                <div id="summary"></div>
+                
+                <p class="call-to-action">
+                    Clique no botão abaixo para me enviar suas respostas e conversarmos no WhatsApp!
+                </p>
+                
+                <a id="whatsapp-link" href="#" target="_blank" class="btn whatsapp-btn">
+                    Chamar no WhatsApp
+                </a>
+
+                <div class="social-info">
+                    <p>Me siga no Instagram:</p>
+                    <a href="https://instagram.com/personal.julianosararoli" target="_blank" class="instagram-handle">
+                        @personal.julianosararoli
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <button id="next-btn" class="btn next-btn" style="display: none;">Próxima Pergunta</button>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

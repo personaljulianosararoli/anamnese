@@ -1,0 +1,157 @@
+/* Definições globais e cores de base */
+:root {
+    /* Cores da sua marca: Laranja (Principal), Roxo (Secundário), Preto */
+    --primary-color: #ff6600; /* Laranja vibrante (Principal para botões e destaque) */
+    --secondary-color: #6a0dad; /* Roxo (Para o título ou outro destaque se necessário) */
+    --whatsapp-color: #28a745; /* Mantemos o verde padrão do WhatsApp para reconhecimento */
+    --background-color: #f4f7f6; /* Fundo leve */
+    --card-background: #ffffff; /* Fundo dos cartões de pergunta */
+    --text-color: #222; /* Texto quase preto */
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.app-container {
+    max-width: 500px;
+    width: 100%;
+    background-color: var(--card-background);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+h1 {
+    color: var(--primary-color); /* Título Principal em Laranja */
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Estilo para os cartões de pergunta/resultado */
+.card {
+    border: 1px solid #eee;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: left;
+    min-height: 150px;
+}
+
+.hidden {
+    display: none; 
+}
+
+/* Estilo dos Botões */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none; 
+    transition: background-color 0.3s;
+}
+
+.next-btn {
+    background-color: var(--primary-color); /* Botão Próximo em Laranja */
+    color: white;
+}
+
+.next-btn:hover {
+    background-color: #cc5500; /* Laranja mais escuro no hover */
+}
+
+.whatsapp-btn {
+    background-color: var(--whatsapp-color); /* Mantido em verde WhatsApp */
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Estilo para Opções de Resposta */
+.option-label {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    font-size: 1em;
+}
+
+.option-label:hover {
+    background-color: #f0f0f0;
+}
+
+/* Quando a opção está selecionada */
+.option-label.selected {
+    border-color: var(--primary-color); /* Borda da seleção em Laranja */
+    background-color: #fff2e6; /* Fundo da seleção em Laranja suave */
+    font-weight: bold;
+}
+
+.option-label input[type="radio"] {
+    display: none; 
+}
+
+/* Informações Sociais - Instagram */
+.social-info {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.instagram-handle {
+    display: block;
+    font-size: 1.2em;
+    color: #c13584; /* Mantido na cor padrão do Instagram */
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.instagram-handle:hover {
+    text-decoration: underline;
+}
+
+/* Estilo para o campo de texto/nome */
+input[type="text"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Novo estilo para a frase de efeito */
+.tagline {
+    font-size: 1.5em;
+    font-weight: 900; /* Mais espesso */
+    color: var(--secondary-color); /* Usando o Roxo para contraste */
+    margin-top: 20px;
+}
